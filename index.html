@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prem Rawal | Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@400;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Pre<span>m.</span></a>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <h3>JAVA DEVELOPER</h3> 
+                <h1>Hi, I'm <span>Prem Rawal</span><br>and I am <span id="typed-text"></span></h1>
+                <p>I'm a Java developer with a passion for creating efficient and scalable applications. My journey is driven by a love for problem-solving and building impactful solutions.</p> 
+                <!-- Make sure your resume is in an 'images' folder -->
+                <a href="images/Resume.pdf" download class="btn">Download CV</a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="about" class="fade-in">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I thrive in collaborative environments and enjoy sharing knowledge with others. With experience in various Java frameworks and technologies, I'm always eager to learn more and take on new challenges.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" data-tab-name="skills">Skills</p>
+                        <p class="tab-links" data-tab-name="experience">Experience</p>
+                        <p class="tab-links" data-tab-name="education">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills"></div>
+                    <div class="tab-contents" id="experience"></div>
+                    <div class="tab-contents" id="education"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="services" class="fade-in">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>Building responsive and dynamic websites using modern technologies to deliver seamless user experiences.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>Backend Development</h2>
+                    <p>Specializing in creating robust and scalable server-side applications with a focus on clean architecture.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store-ios"></i>
+                    <h2>App Development</h2>
+                    <p>Developing efficient and user-friendly mobile applications that solve real-world problems.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="portfolio" class="fade-in">
+        <div class="container">
+            <h1 class="sub-title">Projects</h1>
+            <div class="work-list">
+                <!-- Projects will be dynamically inserted here by script.js -->
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="fade-in">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <!-- UPDATED: Personal information placeholders -->
+                    <p><i class="fa-solid fa-paper-plane"></i> p.info508@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 9742463760</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/prem-rawal/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/Premr24" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/thisis.prem_/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <!-- UPDATED: Form tag is now ready for Formspree -->
+                    <form action="https://formspree.io/f/xyzdjpqj" method="POST">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p><i class="fa-regular fa-copyright"></i> Copyright 2025</p>
+        </div>
+    </div>
+
+    <!-- Project Modal Structure -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+    <div id="project-modal" class="modal">
+        <div class="modal-header">
+            <h3 id="modal-title">Project Title</h3>
+            <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+        </div>
+        <div class="modal-body">
+            <p id="modal-description">Project description goes here.</p>
+            <!-- GitHub button will be inserted here by script.js -->
+            <h4>Technologies Used:</h4>
+            <div id="modal-tech-stack" class="tech-stack">
+                <!-- Tech stack will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
